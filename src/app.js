@@ -682,10 +682,10 @@ GPS|نظام تحديد المواقع
       window.speechSynthesis.speak(utterance);
       return;
     }
-    const url = new URL(clipUrl, location.origin);
+    const url = new URL(clipUrl, document.baseURI);
     if (url.origin !== location.origin) { showToast('يجب أن يكون التسجيل محفوظًا محليًا داخل الموقع.'); return; }
     stopSpeech();
-    currentAudio = new Audio(url.pathname);
+    currentAudio = new Audio(url.href);
     currentAudio.volume = Math.max(0, Math.min(1, Number(els.speechVolume.value) / 100));
     currentAudio.playbackRate = Number(els.speechRate.value);
     const clip = currentAudio;
