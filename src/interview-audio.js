@@ -191,4 +191,32 @@ window.INTERVIEW_AUDIO = {
     "question": "./audio/question-48.wav",
     "answer": "./audio/answer-48.wav"
   }
+  ,"conflicting-instructions": {
+    "question": "./audio/question-49.wav",
+    "answer": "./audio/answer-49.wav"
+  }
+  ,"early-assignment": {
+    "question": "./audio/question-50.wav",
+    "answer": "./audio/answer-50.wav"
+  }
+  ,"cultural-awareness": {
+    "question": "./audio/question-51.wav",
+    "answer": "./audio/answer-51.wav"
+  }
+  ,"constructive-feedback": {
+    "question": "./audio/question-52.wav",
+    "answer": "./audio/answer-52.wav"
+  }
+  ,"colleague-conduct": {
+    "question": "./audio/question-53.wav",
+    "answer": "./audio/answer-53.wav"
+  }
+  ,"unfamiliar-assignment": {
+    "question": "./audio/question-54.wav",
+    "answer": "./audio/answer-54.wav"
+  }
+  ,"reliability": {
+    "question": "./audio/question-55.wav",
+    "answer": "./audio/answer-55.wav"
+  }
 };

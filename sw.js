@@ -1,4 +1,4 @@
-const CACHE_NAME = 'interview-studio-offline-v19';
+const CACHE_NAME = 'interview-studio-offline-v20';
 const APP_BASE = new URL('.', self.registration.scope);
 const asset = path => new URL(path.replace(/^\/+/, ''), APP_BASE).href;
 const HERO_IMAGE = asset('/hero-image.webp');
@@ -7,6 +7,10 @@ const AUDIO_PATHS = Array.from({ length: 33 }, (_, i) => {
   return [asset(`/audio/question-${number}.mp3`), asset(`/audio/answer-${number}.mp3`)];
 }).flat();
 for (let i = 34; i <= 48; i += 1) {
+  const number = String(i).padStart(2, '0');
+  AUDIO_PATHS.push(asset(`/audio/question-${number}.wav`), asset(`/audio/answer-${number}.wav`));
+}
+for (let i = 49; i <= 55; i += 1) {
   const number = String(i).padStart(2, '0');
   AUDIO_PATHS.push(asset(`/audio/question-${number}.wav`), asset(`/audio/answer-${number}.wav`));
 }
