@@ -1,4 +1,4 @@
-const CACHE_NAME = 'interview-studio-offline-v17';
+const CACHE_NAME = 'interview-studio-offline-v18';
 const APP_BASE = new URL('.', self.registration.scope);
 const asset = path => new URL(path.replace(/^\/+/, ''), APP_BASE).href;
 const HERO_IMAGE = asset('/hero-image.webp');
@@ -6,13 +6,17 @@ const AUDIO_PATHS = Array.from({ length: 33 }, (_, i) => {
   const number = String(i + 1).padStart(2, '0');
   return [asset(`/audio/question-${number}.mp3`), asset(`/audio/answer-${number}.mp3`)];
 }).flat();
+for (let i = 34; i <= 48; i += 1) {
+  const number = String(i).padStart(2, '0');
+  AUDIO_PATHS.push(asset(`/audio/question-${number}.wav`), asset(`/audio/answer-${number}.wav`));
+}
 const APP_SHELL = [
   '/', '/index.html', '/manifest.webmanifest', '/manus-routes.json', '/brand-mark.svg',
   '/icon-192.png', '/icon-512.png', '/icon-maskable-512.png',
-  '/src/style.css?v=17', '/src/accessible.css?v=17', '/src/content.js',
+  '/src/style.css?v=18', '/src/accessible.css?v=18', '/src/content.js',
   '/src/offline-dictionary.js', '/src/arabic-pronunciation.js?v=17',
-  '/src/arabic-pronunciation-data.js?v=17', '/src/interview-audio.js',
-  '/src/word-audio-map.js', '/src/app.js?v=17', '/hero-image.webp',
+  '/src/arabic-pronunciation-data.js?v=18', '/src/interview-audio.js',
+  '/src/word-audio-map.js', '/src/app.js?v=18', '/hero-image.webp',
 ].map(asset).concat(AUDIO_PATHS);
 
 self.addEventListener('install', event => {

@@ -131,4 +131,64 @@ window.INTERVIEW_AUDIO = {
     "question": "./audio/question-33.mp3",
     "answer": "./audio/answer-33.mp3"
   }
+  ,"protocol-welcome": {
+    "question": "./audio/question-34.wav",
+    "answer": "./audio/answer-34.wav"
+  }
+  ,"professional-appearance": {
+    "question": "./audio/question-35.wav",
+    "answer": "./audio/answer-35.wav"
+  }
+  ,"quiet-passenger": {
+    "question": "./audio/question-36.wav",
+    "answer": "./audio/answer-36.wav"
+  }
+  ,"diplomatic-protocol": {
+    "question": "./audio/question-37.wav",
+    "answer": "./audio/answer-37.wav"
+  }
+  ,"unauthorised-entry": {
+    "question": "./audio/question-38.wav",
+    "answer": "./audio/answer-38.wav"
+  }
+  ,"unattended-item": {
+    "question": "./audio/question-39.wav",
+    "answer": "./audio/answer-39.wav"
+  }
+  ,"movement-inquiry": {
+    "question": "./audio/question-40.wav",
+    "answer": "./audio/answer-40.wav"
+  }
+  ,"social-media-privacy": {
+    "question": "./audio/question-41.wav",
+    "answer": "./audio/answer-41.wav"
+  }
+  ,"defensive-driving": {
+    "question": "./audio/question-42.wav",
+    "answer": "./audio/answer-42.wav"
+  }
+  ,"adverse-weather": {
+    "question": "./audio/question-43.wav",
+    "answer": "./audio/answer-43.wav"
+  }
+  ,"gps-failure": {
+    "question": "./audio/question-44.wav",
+    "answer": "./audio/answer-44.wav"
+  }
+  ,"passenger-comfort": {
+    "question": "./audio/question-45.wav",
+    "answer": "./audio/answer-45.wav"
+  }
+  ,"passenger-illness": {
+    "question": "./audio/question-46.wav",
+    "answer": "./audio/answer-46.wav"
+  }
+  ,"safe-parking": {
+    "question": "./audio/question-47.wav",
+    "answer": "./audio/answer-47.wav"
+  }
+  ,"fuel-shortage": {
+    "question": "./audio/question-48.wav",
+    "answer": "./audio/answer-48.wav"
+  }
 };

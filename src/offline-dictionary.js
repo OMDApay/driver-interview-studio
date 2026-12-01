@@ -297,7 +297,75 @@ journeys|رحلات
 doing|القيام بـ
 requires|يتطلب
 questions|أسئلة
-`.trim().split('\n').map(row => {
+accept|يقبل
+according|وفقًا لـ
+adapt|يتكيّف
+airport|مطار
+anticipating|يتوقع مسبقًا
+appearance|مظهر
+arrived|وصل
+assist|يساعد
+bad|سيئ
+became|أصبح
+behaving|يتصرف
+behaviour|سلوك
+braking|الكبح
+clothing|ملابس
+comfort|راحة
+comfortable|مريح
+conflicting|متضارب
+confrontation|مواجهة
+constructive|بنّاء
+controlling|التحكم في
+criticism|انتقاد
+cultural|ثقافي
+cultures|ثقافات
+defensive|دفاعي
+differences|اختلافات
+enter|يدخل
+feedback|ملاحظات
+greet|يحيّي
+hazards|مخاطر
+ill|مريض
+increase|يزيد
+item|غرض
+luggage|أمتعة
+media|وسائل الإعلام
+method|طريقة
+morning|الصباح
+navigation|ملاحة
+necessary|ضروري
+parking|موقف سيارات
+plan|يخطط
+preference|تفضيل
+prefers|يفضّل
+privacy|خصوصية
+proceeding|المضي قدمًا
+protocol|بروتوكول
+providing|تقديم
+ran|نفد / ركض
+refer|يُحيل
+refuse|يرفض
+scheduled|مجدول
+security|أمن
+serious|خطير / جاد
+smooth|سلس
+smoothly|بسلاسة
+social|اجتماعي
+steering|التوجيه بالمقود
+stopped|توقف
+talk|يتحدث
+touching|اللمس
+travel|السفر / التنقل
+trustworthy|جدير بالثقة
+two|اثنان
+unattended|متروك دون مراقبة
+unauthorised|غير مخوّل
+unfamiliar|غير مألوف
+unnecessary|غير ضروري
+unprofessionally|بشكل غير مهني
+wear|يرتدي
+	`.trim().split('\n').map(row => {
   const split = row.indexOf('|');
   return [row.slice(0, split).toLowerCase(), row.slice(split + 1)];
 }));

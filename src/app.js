@@ -659,7 +659,27 @@ GPS|نظام تحديد المواقع
     if (currentAudio && currentSpeaking === kind) { stopSpeech(); showToast('تم إيقاف المقطع.'); return; }
     const clipUrl = window.INTERVIEW_AUDIO?.[question.id]?.[kind];
     if (!clipUrl) {
-      showToast('المقطع الصوتي غير متاح الآن.');
+      if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+        showToast('لا يتوفر تسجيل لهذا السؤال، كما أن نطق الجهاز غير مدعوم.');
+        return;
+      }
+      stopSpeech();
+      const text = kind === 'question' ? question.q : question.answer.join(' ');
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'en-IN';
+      utterance.volume = Math.max(0, Math.min(1, Number(els.speechVolume.value) / 100));
+      utterance.rate = Number(els.speechRate.value);
+      const localVoice = voiceOptions.find(voice => /^en[-_]IN$/i.test(voice.lang))
+        || voiceOptions.find(voice => /^en([-_]|$)/i.test(voice.lang));
+      if (localVoice) utterance.voice = localVoice;
+      const token = ++audioToken;
+      currentSpeaking = kind;
+      setSpeaking(kind);
+      utterance.onend = () => { if (token === audioToken) stopSpeech(); };
+      utterance.onerror = () => {
+        if (token === audioToken) { stopSpeech(); showToast('تعذر تشغيل صوت الجهاز لهذا المقطع.'); }
+      };
+      window.speechSynthesis.speak(utterance);
       return;
     }
     const url = new URL(clipUrl, location.origin);
