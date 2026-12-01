@@ -1,4 +1,4 @@
-const CACHE_NAME = 'interview-studio-offline-v20';
+const CACHE_NAME = 'interview-studio-offline-v21';
 const APP_BASE = new URL('.', self.registration.scope);
 const asset = path => new URL(path.replace(/^\/+/, ''), APP_BASE).href;
 const HERO_IMAGE = asset('/hero-image.webp');
@@ -20,7 +20,7 @@ const APP_SHELL = [
   '/src/style.css?v=18', '/src/accessible.css?v=18', '/src/content.js',
   '/src/offline-dictionary.js', '/src/arabic-pronunciation.js?v=17',
   '/src/arabic-pronunciation-data.js?v=18', '/src/interview-audio.js',
-  '/src/word-audio-map.js', '/src/app.js?v=19', '/hero-image.webp',
+  '/src/word-audio-map.js', '/src/app.js?v=20', '/hero-image.webp',
 ].map(asset).concat(AUDIO_PATHS);
 
 self.addEventListener('install', event => {

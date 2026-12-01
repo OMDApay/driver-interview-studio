@@ -689,6 +689,7 @@ GPS|نظام تحديد المواقع
     currentAudio.volume = Math.max(0, Math.min(1, Number(els.speechVolume.value) / 100));
     currentAudio.playbackRate = Number(els.speechRate.value);
     const clip = currentAudio;
+    currentSpeaking = kind;
     setSpeaking(kind);
     clip.onended = () => { if (currentAudio === clip) { currentAudio = null; setSpeaking(null); } };
     clip.onerror = () => { if (currentAudio !== clip) return; currentAudio = null; setSpeaking(null); showToast('تعذر تشغيل المقطع. تحقق من إعدادات الصوت.'); };
